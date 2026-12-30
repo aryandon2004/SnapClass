@@ -1,0 +1,63 @@
+.env
+
+.vscode
+
+*.pyc   
+.DS_Store   
+
+_pycache__/
+
+venv/
+.venv-py312/
+
+.streamlit/
+
+
+dist/
+
+# Environment and secret files
+.env.*
+!.env.example
+*.env
+*.pem
+*.key
+
+# Python caches and test artifacts
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Virtual environments
+env/
+.env/
+
+# Python build artifacts
+build/
+*.egg-info/
+.eggs/
+wheels/
+
+# Local databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Streamlit runtime artifacts
+.streamlit/secrets.toml
+
+# IDE and editor files
+.idea/
+*.swp
+*.swo
+
+# macOS metadata
+.AppleDouble
+.LSOverride
+Icon?
